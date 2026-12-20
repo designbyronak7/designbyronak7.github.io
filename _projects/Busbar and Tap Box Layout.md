@@ -2,7 +2,7 @@
 name: Tap box and busbar layout
 tools: [Busbars, Tap Boxes, Cable Bus, Mechanical Design]
 image: /assets/img/projects/tap-box-busbar-reference.jpg
-description: Generalized professional example of mechanical fit checks for tap boxes and busbar assemblies, including conductor entry, clearances, supports, and connection access.
+description: Mechanical design coordination for a high-current tap box with a specified 50 kA SCCR, covering preliminary busbar ampacity, spacing, supports, connections, and enclosure layout.
 permalink: /projects/tap-box-busbar-design/
 ---
 
@@ -12,19 +12,21 @@ permalink: /projects/tap-box-busbar-design/
 
 <p class="project-kicker">Power Bus Way · generalized professional example</p>
 
-## Design problem
+## Engineering challenge: 50 kA SCCR
 
-A tap box has to accept incoming conductors and route them to busbar connections without blocking access to the bolted joints.
+The tap box had to meet a specified 50 kA short-circuit current rating (SCCR). Busbar ampacity was only the first check; spacing, supports, bolted joints, mounting, and enclosure strength also mattered under fault forces.
 
-## My role
+## My contribution
 
-I check conductor entry and routing, busbar and support fit, enclosure clearances, and reach to the bolted connections.
+I built the 3D model, mechanical layout, and fabrication drawings in Autodesk Inventor. I calculated the copper busbar cross-sectional area for a preliminary ampacity check, then reviewed the applicable CSA C22.2 No. 244:19 and Canadian Electrical Code, Part I requirements, including the short-circuit rating and busbar-spacing information in Table G3.1.
 
-**Design decision:** I lay out the conductor path and joint access first, then coordinate the enclosure entry and supports around them.
+I coordinated with senior engineers to review the proposed busbar, supports, connections, and enclosure for the specified fault-current conditions.
 
-**Constraints:** available enclosure space and connection locations shape the layout. Numeric dimensions and equipment ratings are omitted from this public reference.
+## Review and result
 
-**Outcome:** I update CAD and drawings and help answer fabrication and assembly questions. The drawing excerpt below is dimension-redacted for this generalized project summary.
+I added the equipment rating to the drawings and followed the engineering revision-control procedure. The design progressed through engineering review for manufacturing release with no code-related comments.
+
+**Takeaway:** A 50 kA SCCR is an assembly review, not just a busbar calculation.
 
 ## Busbar assembly reference
 

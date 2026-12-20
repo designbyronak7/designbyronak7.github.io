@@ -70,7 +70,7 @@ permalink: /
     <div class="work-grid">
       <a class="work-card" href="/projects/tap-box-busbar-design/">
         <img class="busbar-photo" src="/assets/img/projects/tap-box-busbar-reference.jpg" alt="Copper busbar assembly with formed conductor branches and bolted support rails">
-        <div class="work-card-copy"><p class="project-kicker">Power Bus Way · generalized example</p><h3>Tap box and busbar layout</h3><p>I check how conductors enter the enclosure, fit around the busbars, and reach the bolted connections.</p><div class="project-tags"><span>Busbars</span><span>Tap boxes</span><span>Fit checks</span></div></div>
+        <div class="work-card-copy"><p class="project-kicker">Power Bus Way · generalized example</p><h3>Tap box and busbar layout</h3><p>I checked preliminary busbar ampacity, support spacing, and enclosure layout for a specified 50 kA SCCR.</p><div class="project-tags"><span>Busbars</span><span>Tap boxes</span><span>50 kA SCCR</span></div></div>
       </a>
       <a class="work-card" href="/projects/cable-bus-enclosure-coordination/">
         <img src="/assets/img/projects/cable-bus-enclosure-reference.jpg" alt="Cable-bus routes and support structures above electrical enclosures in an installation corridor">
