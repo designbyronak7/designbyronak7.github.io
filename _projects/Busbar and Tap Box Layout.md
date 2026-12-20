@@ -1,45 +1,39 @@
 ---
-name: Tap box and busbar layout
-tools: [Busbars, Tap Boxes, Cable Bus, Mechanical Design]
-image: /assets/img/projects/tap-box-busbar-reference.jpg
-description: Mechanical design coordination for a high-current tap box with a specified 50 kA SCCR, covering preliminary busbar ampacity, spacing, supports, connections, and enclosure layout.
+name: Engineering a Tap Box to Meet a 50 kA Short-Circuit Rating
+tools: [Autodesk Inventor, Busbars, Tap Boxes, "SCCR review"]
+image: /assets/img/projects/tap-box-busbar-layout-reference-redacted.png
+image_alt: Dimension-redacted front-view tap box drawing showing the busbar and conductor arrangement
+description: Mechanical design of a high-current tap box with a specified 50 kA SCCR, including preliminary busbar ampacity, support spacing, connections, and enclosure review.
 permalink: /projects/tap-box-busbar-design/
 ---
 
 <link rel="stylesheet" href="/assets/css/ronak-portfolio.css">
 
-# Tap box and busbar layout
+# Engineering a Tap Box to Meet a 50 kA Short-Circuit Rating
 
-<p class="project-kicker">Power Bus Way · generalized professional example</p>
+<p class="project-kicker">Power Bus Way · professional experience</p>
 
-## Engineering challenge: 50 kA SCCR
+## The engineering challenge
 
-The tap box had to meet a specified 50 kA short-circuit current rating (SCCR). Busbar ampacity was only the first check; spacing, supports, bolted joints, mounting, and enclosure strength also mattered under fault forces.
+The tap box had to meet a specified 50 kA short-circuit current rating (SCCR). Busbar ampacity was only the start. Spacing, supports, bolted joints, mounting, and enclosure strength all mattered when fault forces hit the assembly.
 
-## My contribution
+## My approach
 
-I built the 3D model, mechanical layout, and fabrication drawings in Autodesk Inventor. I calculated the copper busbar cross-sectional area for a preliminary ampacity check, then reviewed the applicable CSA C22.2 No. 244:19 and Canadian Electrical Code, Part I requirements, including the short-circuit rating and busbar-spacing information in Table G3.1.
+I built the 3D model, mechanical layout, and fabrication drawings in Autodesk Inventor. I calculated the copper busbar cross-sectional area for a preliminary ampacity check, then reviewed CSA C22.2 No. 244:19, including the short-circuit and busbar-spacing information in Table G3.1, along with the Canadian Electrical Code, Part I.
 
-I coordinated with senior engineers to review the proposed busbar, supports, connections, and enclosure for the specified fault-current conditions.
+I worked with senior engineers to review how the busbar arrangement, support locations, mounting, connections, and enclosure would hold up under the specified fault-current conditions.
 
 ## Review and result
 
-I added the equipment rating to the drawings and followed the engineering revision-control procedure. The design progressed through engineering review for manufacturing release with no code-related comments.
+I added the equipment rating to the drawings and followed engineering revision control. The design progressed through engineering review for manufacturing release without code-related comments.
 
-**Takeaway:** A 50 kA SCCR is an assembly review, not just a busbar calculation.
-
-## Busbar assembly reference
-
-<figure class="project-visual">
-  <img src="/assets/img/projects/tap-box-busbar-reference.jpg" alt="Copper busbar assembly with formed conductor branches and bolted support rails">
-  <figcaption>Reference photo for visual context; not a customer-specific project image.</figcaption>
-</figure>
+**Takeaway:** Busbar ampacity is only the starting point. The 50 kA SCCR depends on the complete assembly.
 
 ## Tap-box layout drawing
 
 <figure class="project-visual project-visual--concept">
-  <img src="/assets/img/projects/tap-box-busbar-layout-reference-redacted.png" alt="Front-view tap-box enclosure drawing with conductor routes and a busbar assembly; numeric dimensions removed" width="873" height="1305" loading="lazy" decoding="async">
-  <figcaption>Reference drawing excerpt; numeric dimensions have been removed.</figcaption>
+  <img src="/assets/img/projects/tap-box-busbar-layout-reference-redacted.png" alt="Dimension-redacted front-view tap box drawing showing the busbar and conductor arrangement" width="873" height="1305" loading="lazy" decoding="async">
+  <figcaption>Supplied drawing excerpt; numeric dimensions removed.</figcaption>
 </figure>
 
 ## Tap-box layout concept
