@@ -36,9 +36,9 @@ I added the equipment rating to the drawings and followed engineering revision c
   <figcaption>Supplied drawing excerpt; numeric dimensions removed.</figcaption>
 </figure>
 
-## Tap-box layout concept
+## Tap-box interior concept
 
 <figure class="project-visual project-visual--concept">
-  <img src="/assets/img/projects/data-center-tapbox-busbars.svg" alt="Simplified concept diagram showing cable entry and three busbars inside a tap box">
-  <figcaption>Concept only · not to scale · not a customer drawing.</figcaption>
+  <img src="/assets/img/projects/tap-box-interior-visualization.jpg" alt="Illustrative open tap-box enclosure with three copper busbars and grouped red, blue, black, and white conductor routes" width="900" height="984" loading="lazy" decoding="async">
+  <figcaption>Illustrative interior concept; not to scale or a production drawing.</figcaption>
 </figure>
