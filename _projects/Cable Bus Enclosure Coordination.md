@@ -25,6 +25,15 @@ Coordinate the cable-bus route, enclosure interfaces, and support locations whil
 
 As a Mechanical Designer, I coordinate 3D CAD models and mechanical drawings. I review routing geometry, support arrangements, mounting interfaces, and installation clearances to identify potential fit-up issues.
 
+## Routing with a 3D point-cloud scan
+
+Once a site scan is registered, its point cloud can serve as the existing-conditions reference. A proposed tray route can be overlaid to review main trunks, bends, branches, risers, drops, supports, and access clearances before updating the CAD model and drawings.
+
+<figure class="project-visual">
+  <img src="/assets/img/projects/cable-bus-point-cloud-route-illustration.jpg" alt="Conceptual cable-tray route through an industrial space, showing main trunks, branch trays, bends, risers, and equipment drops" width="1200" height="676" loading="lazy" decoding="async">
+  <figcaption>Conceptual route illustration only; not an actual point-cloud scan or production layout.</figcaption>
+</figure>
+
 ### Coordination work
 
 - **Routing and interfaces:** Align enclosure and support details with the cable-bus route and surrounding installation geometry.
