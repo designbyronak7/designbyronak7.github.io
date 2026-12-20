@@ -22,15 +22,22 @@ I check conductor entry and routing, busbar and support fit, enclosure clearance
 
 **Design decision:** I lay out the conductor path and joint access first, then coordinate the enclosure entry and supports around them.
 
-**Constraints:** available enclosure space and connection locations shape the layout. Customer dimensions, ratings, and geometry are not shown.
+**Constraints:** available enclosure space and connection locations shape the layout. Numeric dimensions and equipment ratings are omitted from this public reference.
 
-**Outcome:** I update CAD and drawings and help answer fabrication and assembly questions. The images below are references and concepts, not customer deliverables.
+**Outcome:** I update CAD and drawings and help answer fabrication and assembly questions. The drawing excerpt below is dimension-redacted for this generalized project summary.
 
 ## Busbar assembly reference
 
 <figure class="project-visual">
   <img src="/assets/img/projects/tap-box-busbar-reference.jpg" alt="Copper busbar assembly with formed conductor branches and bolted support rails">
   <figcaption>Reference photo for visual context; not a customer-specific project image.</figcaption>
+</figure>
+
+## Tap-box layout drawing
+
+<figure class="project-visual project-visual--concept">
+  <img src="/assets/img/projects/tap-box-busbar-layout-reference-redacted.png" alt="Front-view tap-box enclosure drawing with conductor routes and a busbar assembly; numeric dimensions removed" width="873" height="1305" loading="lazy" decoding="async">
+  <figcaption>Reference drawing excerpt; numeric dimensions have been removed.</figcaption>
 </figure>
 
 ## Tap-box layout concept
